@@ -2,7 +2,7 @@
 
 The formats of the **three required inputs** are described below. 
 
-**An input file can contain the required columns in any order, with any column delimiter, with or without a column header, as long as the non-default column delimiters and column indices are specified using the appropriate input file [configuration parameters](https://github.com/cancerit/C-SAR/configuration/#input-file-headers-delimiter-sand-columns).**
+**An input file can contain the required columns in any order, with any column delimiter, with or without a column header, as long as the non-default column delimiters and column indices are specified using the appropriate input file [configuration parameters](https://github.com/cancerit/C-SAR/Configuration/#input-file-headers-delimiter-sand-columns).**
 
 ### sgRNA library file
 
