@@ -1,4 +1,4 @@
-## Overview
+## Overview
 
 **C-SAR (CRISPR single guide analysis reporting)** is a [Nextflow](https://www.nextflow.io/) pipeline for the analysis of single guide CRISPR screens. It forms part of a suite of complementary tools:
 
